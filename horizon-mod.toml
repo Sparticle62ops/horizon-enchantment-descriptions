@@ -32,7 +32,7 @@ license = "LGPL-2.1-only"
 homepage = "https://github.com/Sparticle62ops/horizon-enchantment-descriptions"
 api = "0.2"
 side = "client"
-capabilities = []
+capabilities = ["registries"]
 
 [native]
 game = "26.3"
