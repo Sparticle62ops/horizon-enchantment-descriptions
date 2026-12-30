@@ -3,7 +3,6 @@
 //! indent and the shift state.
 
 
-use horizon_core::nbt::JavaString;
 use mod_api::{Tag, Text};
 use mod_api::text::TextContent;
 
@@ -163,14 +162,14 @@ fn description_line_shape() {
 fn enchantment_entries_from_components() {
     assert_eq!(
         d::entries_from_tag(&Tag::compound(vec![(
-            JavaString::from("minecraft:sharpness"),
+            "minecraft:sharpness",
             Tag::Short(5)
         )])),
         vec![("minecraft:sharpness".to_owned(), 5)]
     );
     assert_eq!(
         d::entries_from_tag(&Tag::compound(vec![(
-            JavaString::from("minecraft:mending"),
+            "minecraft:mending",
             Tag::Int(1)
         )])),
         vec![("minecraft:mending".to_owned(), 1)]
